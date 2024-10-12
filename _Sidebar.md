@@ -1,5 +1,4 @@
 [![Home](https://github.com/user-attachments/assets/15e7c795-4b34-4220-b76b-7b64283de359)](./)
-## Ultimate Star Wars Outlaws ModLoader
 <details>
   <summary><a href="./Building">Building</a></summary>
   <ul>
